@@ -34,3 +34,9 @@ The primary reader is an individual developer confronting a real ethical choice 
 - [English topics](docs/domain/en/README.md) · [Chinese topics](docs/domain/README.md)
 - Add Chinese topics under `docs/domain/` and English equivalents with kebab-case names under `docs/domain/en/`; update both indexes.
 - Check source claims, numbers, translation consistency, and relative links. Commit to `main`.
+
+## Shared engineering baseline
+
+Follow [Motherland engineering and language rules](https://github.com/Tanramisu/Motherland/blob/main/docs/language-rules.md) for AI-written code. Apply the repository-specific requirements below together with the existing validation rules.
+
+- This is a research/documentation repository, not a software product. Apply the baseline to any future supporting scripts, not to the substantive ethics argument; preserve source evidence and the existing bilingual checks. Do not invent a software stack or coding check for this repository.
