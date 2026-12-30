@@ -35,6 +35,10 @@ The primary reader is an individual developer confronting a real ethical choice 
 - Add Chinese topics under `docs/domain/` and English equivalents with kebab-case names under `docs/domain/en/`; update both indexes.
 - Check source claims, numbers, translation consistency, and relative links. Commit to `main`.
 
+## Development first principles
+
+Follow [Motherland AI development first principles](https://github.com/Tanramisu/Motherland/blob/main/docs/ai-development-principles.md). The research reader's actual dilemma and the quality of the evidence matter more than the number of topics or arguments. Preserve conflicting positions and originals, do not treat a user's example or a model's conclusion as the whole scope, and keep engineering rules separate from ethical conclusions.
+
 ## Shared engineering baseline
 
 Follow [Motherland engineering and language rules](https://github.com/Tanramisu/Motherland/blob/main/docs/language-rules.md) for AI-written code. Apply the repository-specific requirements below together with the existing validation rules.
